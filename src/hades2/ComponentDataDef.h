@@ -154,10 +154,6 @@ class ComponentDataDef {
     float mMoveSpeed;
     float mMoveEaseIn;
     float mMoveEaseOut;
-    float mShakeSpeed;
-    float mShakeDistance;
-    float mShakeDuration;
-    float mShakeFalloffSpeed;
     float mColorChangeSpeed;
     float mFlashTextWhileSelectedColorChangeSpeed;
     float mWidthChangeSpeed;
@@ -185,5 +181,5 @@ class ComponentDataDef {
     float mCharacterFadeGreen;
     float mCharacterFadeBlue;
 };
-static_assert(sizeof(ComponentDataDef) == 0x2C8, "Incorrect sgg::ComponentDataDef size");
+static_assert(sizeof(ComponentDataDef) == 0x2B8, "Incorrect sgg::ComponentDataDef size");
 } // namespace sgg

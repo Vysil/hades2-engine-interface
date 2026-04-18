@@ -43,16 +43,14 @@ class MainMenuScreen : public MenuScreen {
     sgg::GUIComponentButton *mMailingListButton;
     sgg::GUIComponentButton *mNextUpdateButton;
     sgg::GUIComponentTextBox *mNextUpdateText;
-    sgg::GUIComponentButton *mXboxChangeProfileButton;
-    sgg::GUIComponentButton *mXboxPressStartButton;
     sgg::GUIComponentTextBox *mXboxGamertagLabel;
     sgg::GUIComponentBox *mFront;
     sgg::GUIComponentButton *mSubscreenOpenButton;
     bool mScreenCovered;
 };
 #ifdef HADES2_DEBUG_VERSION
-static_assert(sizeof(MainMenuScreen) == 0x3A8, "Incorrect sgg::MainMenuScreen size");
+static_assert(sizeof(MainMenuScreen) == 0x398, "Incorrect sgg::MainMenuScreen size");
 #else
-static_assert(sizeof(MainMenuScreen) == 0x390, "Incorrect sgg::MainMenuScreen size");
+static_assert(sizeof(MainMenuScreen) == 0x380, "Incorrect sgg::MainMenuScreen size");
 #endif
 } // namespace sgg
